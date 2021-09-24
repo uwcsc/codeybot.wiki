@@ -1,5 +1,5 @@
 ## Goal
-This Wiki will walk you through how to set up and run CSC's discord bot locally.
+This wiki will walk you through how to set up and run CSC's discord bot locally.
 
 ## Steps
 1. Install nodejs and npm on your machine, this link should help: https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
