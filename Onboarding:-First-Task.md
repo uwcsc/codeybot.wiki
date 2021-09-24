@@ -1,5 +1,5 @@
 ## Goal
-This Wiki should walk you through our pull request (PR) review and merging process, allowing you to become familiar with making changes to codeybot. As your first task, you will add your discord information to `config/owners.yml` to gain special owner privileges.
+This wiki should walk you through our pull request (PR) review and merging process, allowing you to become familiar with making changes to codeybot. As your first task, you will add your discord information to `config/owners.yml` to gain special owner privileges.
 
 ## Steps
 1. Go to the root directory of this project.
