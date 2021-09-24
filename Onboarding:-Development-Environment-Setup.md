@@ -1,5 +1,7 @@
-This ticket will walk you through how to set up and run CSC's discord bot locally.
+## Goal
+This Wiki will walk you through how to set up and run CSC's discord bot locally.
 
+## Steps
 1. Install nodejs and npm on your machine, this link should help: https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
 2. Install yarn by running `npm install --global yarn`
 3. Clone this repo on your computer https://git.uwaterloo.ca/csc/discord-bot, if you don't have access, ask Neil or another CSC exec.
