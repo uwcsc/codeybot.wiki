@@ -13,5 +13,5 @@ This wiki should walk you through our pull request (PR) review and merging proce
 1. Once you have at least one approval, you can hit the "Squash and merge" button.
 1. Delete your branch once your PR is merged.
 1. Once your PR is merged, a CD pipeline will automatically deploy your change to staging. Monitor the #staging channel in the testing server until you see "Codey is up!".
-1. In a PR that introduces a new feature, it is a good idea to test in staging to verify that your changes worked. In this case, your changes should've granted you access to special commands, run `.help` and check if you have access to commands such as `.eval` or `.load`.
+1. In a PR that introduces a new feature, it is a good idea to test using the staging bot to verify that your changes worked. In this case, your changes should've granted you access to special commands, run `.help` and check if you have access to commands such as `.eval` or `.load`.
 1. Congrats on your first changes!
