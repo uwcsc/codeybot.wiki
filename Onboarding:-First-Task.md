@@ -1,6 +1,11 @@
 ## Goal
 This wiki should walk you through our pull request (PR) review and merging process, allowing you to become familiar with making changes to codeybot. As your first task, you will add your discord information to `config/owners.yml` to gain special owner privileges.
 
+## Prerequisites
+- Git CLI
+- Basic command line knowledge
+- IDE or editor of choice
+
 ## Steps
 1. Go to the root directory of this project.
 1. Pull the latest changes from origin: `git pull`.
