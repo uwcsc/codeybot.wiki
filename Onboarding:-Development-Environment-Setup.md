@@ -15,10 +15,16 @@ This wiki will walk you through how to set up and run CSC's discord bot locally.
     1. Go to the OAuth2 section in your discord app page on the developer portal.
     1. Check off "bot" to generate the appropriate link, then go to that link and add your bot to the server.
     1. If you can't find the test server above, ask dankat#2959 to give you admin permissions.
-1. Configure environment variables.
+1. Configure environment variables. 
     1. Add a `.env` file in the root directory of the project.
     1. Add `BOT_TOKEN=<your_bot_token>` to `.env`, the token can be found on the developer portal under the bot section of your app.
-    1. Add `NOTIF_CHANNEL_ID=<your_channel_id>` and `MOD_CHANNEL_ID=<your_channel_id>` to `.env`, this is the channel the bot will send system and mod notifications to.
+1. Configure config variables.
+    1. Add a `vars.json` file under `/config/dev`
+    1. Add the following to `vars.json`:
+    1. TARGET_GUILD_ID: the guild (server) in which coffee chats are being held.
+    1. COFFEE_ROLE_ID: the ID of the role the bot will use to decide who is enrolled into coffeechats.
+    1. NOTIF_CHANNEL_ID: the ID of the channel the bot will send system notifications to.
+    1. MOD_CHANNEL_ID : the ID of the discord mod channel.
 1. Install docker on your machine: https://docs.docker.com/get-docker/.
 1. Run `yarn image:build` to build the docker image for the bot.
 1. Run `yarn start` to start the docker container for the bot.
