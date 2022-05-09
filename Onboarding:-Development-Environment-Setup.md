@@ -24,7 +24,8 @@ This wiki will walk you through how to set up and run CSC's discord bot locally.
     1. TARGET_GUILD_ID: the guild (server) in which coffee chats are being held.
     1. COFFEE_ROLE_ID: the ID of the role the bot will use to decide who is enrolled into coffeechats.
     1. NOTIF_CHANNEL_ID: the ID of the channel the bot will send system notifications to.
-    1. MOD_CHANNEL_ID : the ID of the discord mod channel.
+    1. ANNOUNCEMENTS_CHANNEL_ID: the ID of the main server announcements channel, in which everyone pings are allowed.
+    1. HONEYPOT_CHANNEL_ID: the ID of the "honeypot" channel, for which people get kicked for sending messages there.
 1. Install docker on your machine: https://docs.docker.com/get-docker/.
 1. Run `yarn image:build` to build the docker image for the bot.
 1. Run `yarn start` to start the docker container for the bot.
