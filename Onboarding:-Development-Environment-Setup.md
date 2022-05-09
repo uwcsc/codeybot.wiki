@@ -17,7 +17,7 @@ This wiki will walk you through how to set up and run CSC's discord bot locally.
     1. If you can't find the test server above, ask dankat#2959 to give you admin permissions.
 1. Configure environment variables. 
     1. Add a `.env` file in the root directory of the project.
-    1. Add `BOT_TOKEN=<your_bot_token>` to `.env`, the token can be found on the developer portal under the bot section of your app.
+    1. Add `DISCORD_TOKEN=<your_bot_token>` to `.env`, the token can be found on the developer portal under the bot section of your app.
 1. Configure config variables.
     1. Add a `vars.json` file under `/config/dev`
     1. Add the following to `vars.json`:
