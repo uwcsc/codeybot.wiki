@@ -11,6 +11,7 @@ This wiki will walk you through how to set up and run CSC's discord bot locally.
 1. Clone this repo on your computer by running `git clone git@github.com:uwcsc/codeybot.git`.
 1. Create a discord application through Discord Developer Portal https://discord.com/developers/applications, you can name your app anything.
 1. Inside your new discord app on the developer portal, go to the Bot section and create a new bot.
+1. Turn on `Server members intent` in the gateway intents on the Bot tab.
 1. Invite your bot to a test discord server (you could use this https://discord.gg/AqBd5utb or your own).
     1. Go to the OAuth2 section in your discord app page on the developer portal.
     1. Check off "bot" to generate the appropriate link, then go to that link and add your bot to the server.
