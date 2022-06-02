@@ -16,7 +16,7 @@ Changes `@user`'s coin balance by `amount`.
 **Sets** `@user`'s coin balance to `amount`.
 1. `.coin check <@user>`\
 Checks `@user`'s coin balance.
-1. `.coin balanace`\
+1. `.coin balance`\
 Checks sender's coin balance.
 # Games
 1. `.blackjack [int bet = 10]` \
