@@ -7,6 +7,7 @@ TODO: Should not be required as CronJob should match weekly.
 *Requires at least moderation permissions* \
 Simulates a coffeematch with `usercount` number of users. Runs repeatedly until a repeated matching of 2 people is found. \
 *Warning*: Try to keep matches < 100 or else bot may hang on other commands.
+
 # Coin
 1. `.coin info` \
 Replies with a basic overview of the codeycoin system.
@@ -14,13 +15,17 @@ Replies with a basic overview of the codeycoin system.
 Changes `@user`'s coin balance by `amount`.
 1. `.coin update <@user> <int amount> [string reason]` \
 **Sets** `@user`'s coin balance to `amount`.
-1. `.coin check <@user>`\
-Checks `@user`'s coin balance.
-1. `.coin balance`\
-Checks sender's coin balance.
+1. `.coin check [<@user>]`\
+Checks `@user`'s coin balance. If user is not supplied, it defaults to the message's user.
+1. `.coin leaderboard`\
+Displays the top 10 current codey coin holders.
+
 # Games
 1. `.blackjack [int bet = 10]` \
 Starts a blackjack game betting `bet`.
+1. `.rps [int bet = 10]` \
+Starts a RPS game with Codey betting `bet`.
+
 # Interviews
 1. `.interviewer signup <string link>`\
 Signs sender up to mock interviews as a mock interviewer.\
@@ -37,6 +42,7 @@ Shows sender's interviewer information, including domains.
 Adds a domain of expertise to interviewer's profile.
 1. `.interviewer list <string domain>`\
 Shows list of interviewers, optionally filtering for domain.
+
 # Profile
 1. `.profile about <@user>`\
 Shows `@user`'s profile.
