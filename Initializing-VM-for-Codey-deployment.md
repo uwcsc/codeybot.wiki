@@ -4,6 +4,14 @@ This page of the wiki documents how to initialize the VM for Codey deployment (m
 
 2. Connect to the VM.
 
+3. Install and configure Docker by doing the following steps:
+```
+sudo snap install docker
+sudo groupadd docker
+sudo usermod -aG docker ${USER}
+sudo chmod 666 /var/run/docker.sock
+```
+
 3. Install Node by following the corresponding instructions here: https://github.com/nodesource/distributions/blob/master/README.md#debinstall. Ensure Node is installed by running `node -v`.
 
 4. Install yarn by running:
